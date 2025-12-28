@@ -72,6 +72,16 @@ button:focus-visible {
   border: solid;
   padding: 3em;
   img{
-    width: 100%;
+    height: 256px;
+    object-fit: scale-down;
   }
+}
+
+div#aplicacion{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3em;
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
 }
